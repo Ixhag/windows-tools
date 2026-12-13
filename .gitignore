@@ -1,0 +1,22 @@
+# Ignore EVERYTHING by default. Only the files un-ignored below get published.
+# Nothing else (keys, keyrings, settings, logs, .exe/.dll) can be committed by accident.
+/*
+
+!/.gitignore
+!/.gitattributes
+!/.gitmodules
+!/README.md
+!/LICENSE
+
+# GPG-TUI: my scripts + pinned GnuPG submodule
+!/gpg/
+/gpg/*
+!/gpg/gpg-tui.ps1
+!/gpg/GPG-TUI.cmd
+!/gpg/gnupg
+
+# Aria2 downloader: my script + pinned aria2 submodule
+!/aria2/
+/aria2/*
+!/aria2/aria2.cmd
+!/aria2/aria2

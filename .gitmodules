@@ -1,0 +1,8 @@
+[submodule "gpg/gnupg"]
+	path = gpg/gnupg
+	url = https://github.com/gpg/gnupg
+	shallow = true
+[submodule "aria2/aria2"]
+	path = aria2/aria2
+	url = https://github.com/aria2/aria2
+	shallow = true
